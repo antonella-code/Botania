@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Botania</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+    <script defer src="js/index.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <a class="header__logo" href="#" aria-label="Botania">Botania</a>
+        <nav class="header__nav">
+            <ol>
+                <li class="header__link"> <a href="#">Interior</a></li>
+                <li class="header__link"> <a href="#">Exterior</a></li>
+                <li class="header__link"> <a href="#">Primavera</a></li>
+                <li class="header__link"> <a href="#">Novedades</a></li>
+            </ol>
+        </nav>
+        <button class="shopping-cart" aria-label="Shopping Cart">
+            <span class="material-symbols-outlined">shopping_cart</span>
+        </button>
+    </header>
+
+    <div class="banner">
+        <span class="banner__content">Llena tu hogar de vida</span>
+        <a class="btn" href="#">VER TODAS LAS PLANTAS</a>
+        <picture>
+            <img src="media/plantas-banner.jpg" loading="lazy" alt="Plantas en el jardín" class="banner__image">
+        </picture>
+    </div>
+
+    <section class="section block">
+        <h1>Plantas de Interior</h1>
+        <p>Las plantas que mejor combinan con tu espacio o estilo de vida.</p>
+    </section>
+
+    <div class="section grid">
+        <div class="card">
+            <div class="card_media">
+                <span class="material-symbols-outlined favorite">favorite</span>
+                <picture>
+                    <img class="grid__img" src="media/bonsai.jpg" loading="lazy" alt="Bonsai Chino">
+                </picture>
+            </div>
+            <a class="h1" href="#">Bonsai Chino</a>
+            <span class="h2">DESDE €67.99</span>
+        </div>
+        <div class="card">
+            <div class="card_media">
+                <span class="material-symbols-outlined favorite">favorite</span>
+                <picture>
+                    <img class="grid__img" src="media/bonsai_morado.jpg" loading="lazy" alt="Bonsai Japonés">
+                </picture>
+            </div>
+            <a class="h1" href="#">Bonsai Japonés</a>
+            <span class="h2">DESDE €32.50</span>
+        </div>
+        <div class="card">
+            <div class="card_media">
+                <span class="material-symbols-outlined favorite">favorite</span>
+                <picture>
+                    <img class="grid__img" src="media/bonsaibalines.jpg" loading="lazy" alt="Bonsai Caballo">
+                </picture>
+            </div>
+            <a class="h1" href="#">Bonsai Caballo</a>
+            <span class="h2">DESDE €44.50</span>
+        </div>
+        <div class="card">
+            <div class="card_media">
+                <span class="material-symbols-outlined favorite">favorite</span>
+                <picture>
+                    <img class="grid__img" src="media/Bonsai_klein.jpg" loading="lazy" alt="Bonsai Vertical">
+                </picture>
+            </div>
+            <a class="h1" href="#">Bonsai Vertical</a>
+            <span class="h2">DESDE €78.39</span>
+        </div>
+    </div>
+
+    <section class="section collections">
+        <div class="collection">
+            <a href="#" class="collection__link">
+                <div class="collection__overlay"></div>
+                <img src="media/coleccion-primavera.jpg" loading="lazy" alt="Colección Primavera">
+                <div class="collection__content">
+                    <h2 class="collection__title">Colección Primavera</h2>
+                    <span class="collection__btn">Descubre más</span>
+                </div>
+            </a>
+        </div>
+        <div class="collection">
+            <a href="#" class="collection__link">
+                <div class="collection__overlay"></div>
+                <img src="media/coleccion-otono.jpg" loading="lazy" alt="Colección Otoño">
+                <div class="collection__content">
+                    <h2 class="collection__title">Colección Otoño</h2>
+                    <span class="collection__btn">Descubre más</span>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer__content">
+            <div class="footer__info">
+                <a class="footer__logo" href="#">Botania</a>
+                <p class="footer__details">Llevamos la naturaleza a tu hogar desde 2020. Bonsais seleccionados con cariño para cada rincón.</p>
+            </div>
+            <div class="footer__info">
+                <h3 class="footer__heading">Explorar</h3>
+                <ol class="footer__links">
+                    <li><a href="#">Interior</a></li>
+                    <li><a href="#">Exterior</a></li>
+                    <li><a href="#">Primavera</a></li>
+                    <li><a href="#">Novedades</a></li>
+                </ol>
+            </div>
+            <div class="footer__info">
+                <h3 class="footer__heading">Ayuda</h3>
+                <ol class="footer__links">
+                    <li><a href="#">Envíos y devoluciones</a></li>
+                    <li><a href="#">Preguntas frecuentes</a></li>
+                </ol>
+            </div>
+            <div class="footer__info">
+                <h3 class="footer__heading">Newsletter</h3>
+                <div class="footer__newsletter">
+                    <input type="email" class="footer__input" placeholder="Tu email">
+                    <button class="footer__btn">Suscribir</button>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
